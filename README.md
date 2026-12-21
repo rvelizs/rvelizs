@@ -34,4 +34,4 @@
 - **Sports Management System (2026):** UX/UI architecture, interactive views, and centralized documentation/version traceability in GitLab (MVP for Colegio de Ingenieros de Arequipa).
 - **Banco del Estudiante (2026–Present):** UI/UX redesign, reusable component library in Figma, and responsive front-end implementation.
 - **Arequipa Architectural Exploration Prototype (2024):** Android Studio app in Java with local JSON processing and Room persistence — **2nd Place, Feria de Proyectos UNSA 2024**.
-- **Escuela de Oratoria AEDA (2023):** Front-end web development and iterative client delivery within a 3-month schedule[cite: 1, 3].
+- **Escuela de Oratoria AEDA (2023):** Front-end web development and iterative client delivery within a 3-month schedule.
